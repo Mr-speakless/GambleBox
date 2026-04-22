@@ -16,3 +16,6 @@ The goal of this project is to create a zero cost and easy play game for the use
 
 # Develop Docs
 For each individual part ( Arduino, Web server, Frontend dashboard) development documents are stored in _docs folder. Read the relevant documentation before starting work.
+
+# git repo
+https://github.com/Mr-speakless/GambleBox
